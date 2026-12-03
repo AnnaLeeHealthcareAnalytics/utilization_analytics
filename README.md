@@ -44,7 +44,7 @@ Key Relationships:
 - Operational Reporting 
 
 
-## SQL Skills Demonstrated
+## Advanced SQL Skills Demonstrated
 
 - Common Table Expressions (CTEs) 
 - Window Functions 
